@@ -1,0 +1,484 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+:root {
+    --bmw-blue: #0066b1;
+    --bmw-light-blue: #6baedc;
+    --bmw-dark: #1a1a1a;
+    --bmw-gray: #f5f5f5;
+    --bmw-white: #ffffff;
+}
+
+body {
+    background-color: var(--bmw-white);
+    color: var(--bmw-dark);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--bmw-white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 60px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--bmw-dark);
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--bmw-blue);
+}
+
+.header-buttons a {
+    text-decoration: none;
+    margin-left: 20px;
+    color: var(--bmw-dark);
+    font-weight: 500;
+}
+
+.header-buttons .test-drive {
+    background-color: var(--bmw-blue);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.header-buttons .test-drive:hover {
+    background-color: #005599;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('img/Bmw\ serie\ 8\ gran\ coupe\ M8\ Competition.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--bmw-white);
+    padding-top: 80px;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 0 20px;
+    z-index: 2;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--bmw-blue);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: background-color 0.3s, transform 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.cta-button:hover {
+    background-color: #005599;
+    transform: translateY(-3px);
+}
+
+/* Models Section */
+.models {
+    padding: 80px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    color: var(--bmw-dark);
+    margin-bottom: 15px;
+}
+
+.section-title p {
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.models-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.model-card {
+    background-color: var(--bmw-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.model-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.model-image {
+    height: 200px;
+    background-color: #ddd;
+    overflow: hidden;
+}
+
+.model-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.model-card:hover .model-image img {
+    transform: scale(1.05);
+}
+
+.model-info {
+    padding: 20px;
+}
+
+.model-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: var(--bmw-dark);
+}
+
+.model-info p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.model-price {
+    font-weight: 700;
+    color: var(--bmw-blue) !important;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.model-link {
+    display: inline-block;
+    color: var(--bmw-blue);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.model-link:hover {
+    color: #005599;
+}
+
+/* Featured Model Section - BMW Série 8 - IMAGEM ALTERADA AQUI */
+.featured-model {
+    padding: 100px 5%;
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)), url('img/Bmw\ serie\ 8.jpg') no-repeat center center/cover;
+    color: var(--bmw-white);
+    text-align: center;
+    position: relative;
+}
+
+.featured-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.featured-content h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: var(--bmw-white);
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.featured-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.featured-content ul {
+    list-style: none;
+    margin-bottom: 40px;
+    text-align: left;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.featured-content ul li {
+    padding: 12px 0;
+    font-size: 1.1rem;
+    position: relative;
+    padding-left: 35px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.featured-content ul li:before {
+    content: "✓";
+    color: var(--bmw-blue);
+    position: absolute;
+    left: 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* Technology Section */
+.technology {
+    background-color: var(--bmw-gray);
+    padding: 80px 5%;
+}
+
+.tech-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.tech-content {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+.tech-image {
+    flex: 1;
+    min-width: 300px;
+    height: 400px;
+    background-color: #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tech-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tech-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--bmw-dark);
+}
+
+.tech-content p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background-color: var(--bmw-dark);
+    color: var(--bmw-white);
+    padding: 60px 5% 30px;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.footer-column h3 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-column h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color: var(--bmw-blue);
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: var(--bmw-blue);
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #333;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: var(--bmw-blue);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav ul {
+        margin: 20px 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 5px 10px;
+    }
+
+    .header-buttons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .tech-container {
+        flex-direction: column;
+    }
+
+    .tech-image {
+        margin-top: 30px;
+    }
+    
+    .featured-content h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .tech-content h2 {
+        font-size: 2rem;
+    }
+    
+    .models-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .featured-content h2 {
+        font-size: 1.8rem;
+    }
+    
+    .featured-content p {
+        font-size: 1rem;
+    }
+    
+    .featured-content ul li {
+        padding-left: 25px;
+        font-size: 1rem;
+    }
+}
